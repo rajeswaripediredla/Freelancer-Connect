@@ -1,4 +1,3 @@
-Here’s a complete **README.md** you can directly use for your GitHub repo
 # 🚀 Freelancer Connect
 
 Freelancer Connect is a full-stack web application that connects clients and freelancers on a single platform. It enables users to post jobs, place bids, communicate in real time, and manage freelance work efficiently.
