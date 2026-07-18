@@ -1,22 +1,22 @@
-# 🚀 Freelancer Connect
+# Freelancer Connect
 
 Freelancer Connect is a full-stack web application that connects clients and freelancers on a single platform. It enables users to post jobs, place bids, communicate in real time, and manage freelance work efficiently.
 
 ---
 
-## 📌 Features
+## Features
 
-- 🔐 User Authentication (Login/Signup)
-- 👤 Role-Based Access (Client & Freelancer)
-- 💼 Job Posting & Management
-- 💰 Bidding System
-- 💬 Real-Time Messaging
-- ⭐ Reviews & Ratings (optional if implemented)
-- 📊 Dashboard for users
+-  User Authentication (Login/Signup)
+-  Role-Based Access (Client & Freelancer)
+-  Job Posting & Management
+-  Bidding System
+-  Real-Time Messaging
+-  Reviews & Ratings (optional if implemented)
+-  Dashboard for users
 
 ---
 
-## 🛠️ Tech Stack
+##  Tech Stack
 
 **Frontend:**
 - React.js
@@ -35,7 +35,7 @@ Freelancer Connect is a full-stack web application that connects clients and fre
 
 ---
 
-## 📂 Project Structure
+##  Project Structure
 
 ```
 
@@ -51,9 +51,9 @@ Freelancer-Connect/
 
 ---
 
-## ⚙️ Installation & Setup
+##  Installation & Setup
 
-### 1️⃣ Clone the repository
+### 1. Clone the repository
 ```bash
 git clone https://github.com/your-username/freelancer-connect.git
 cd freelancer-connect
@@ -61,7 +61,7 @@ cd freelancer-connect
 
 ---
 
-### 2️⃣ Setup Backend
+### 2. Setup Backend
 
 ```bash
 cd server
@@ -87,7 +87,7 @@ npm start
 
 ---
 
-### 3️⃣ Setup Frontend
+### 3️. Setup Frontend
 
 ```bash
 cd client
@@ -97,7 +97,7 @@ npm start
 
 ---
 
-## 🌐 Usage
+##  Usage
 
 * Register as a **Client** or **Freelancer**
 * Clients can post jobs
@@ -107,7 +107,7 @@ npm start
 
 ---
 
-## 🔐 Security Features
+##  Security Features
 
 * Password hashing
 * JWT Authentication
@@ -116,7 +116,7 @@ npm start
 
 ---
 
-## 🚀 Deployment
+##  Deployment
 
 * Frontend: Vercel / Netlify
 * Backend: Render / AWS
@@ -124,29 +124,29 @@ npm start
 
 ---
 
-## 📈 Future Enhancements
+##  Future Enhancements
 
-* 💳 Payment Integration (Razorpay/Stripe)
-* 🤖 AI-based job recommendations
-* 📱 Mobile app version
-* 📊 Advanced analytics dashboard
+*  Payment Integration (Razorpay/Stripe)
+*  AI-based job recommendations
+*  Mobile app version
+*  Advanced analytics dashboard
 
 ---
 
-## 🤝 Contributing
+##  Contributing
 
 Contributions are welcome!
 Feel free to fork this repo and submit a pull request.
 
 ---
 
-## 📄 License
+##  License
 
 This project is open-source and available under the MIT License.
 
 ---
 
-## 👩‍💻 Author
+##  Author
 
 Developed by Rajeswari Pediredla
 **Team Members**
